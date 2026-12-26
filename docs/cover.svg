@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="LensDesk. Camera, gesture control and speech for Windows.">
+<defs>
+<linearGradient id="bk" x2="1" y2=".4"><stop stop-color="#09111d"/><stop offset="1" stop-color="#123344"/></linearGradient>
+<radialGradient id="lens"><stop stop-color="#071323"/><stop offset=".65" stop-color="#15394c"/><stop offset="1" stop-color="#091823"/></radialGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#9aefd9" opacity=".23"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="22" fill="url(#bk)"/>
+<rect x="660" width="520" height="310" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="65" y="68" font-size="17" font-weight="bold" letter-spacing="4" fill="#62ebc2">WINDOWS   /   PYTHON   /   V3.1</text>
+<text x="58" y="173" font-size="102" font-weight="bold" letter-spacing="-5" fill="#f3f8ff">Lens<tspan fill="#62ebc2">Desk</tspan></text>
+<text x="65" y="235" font-size="28" fill="#c2d6e9">Camera, gesture control and speech</text></g>
+<g transform="translate(935 155)" fill="none" stroke="#62ebc2">
+<path d="M-144 -64v-36h40 M104 -100h40v36 M144 64v36h-40 M-104 100h-40v-36" stroke-width="5" stroke-linecap="round"/>
+<circle r="126" stroke-dasharray="1 7" stroke-width="5" opacity=".5"/>
+<circle r="104" fill="url(#lens)" stroke="#386277" stroke-width="2"/>
+<circle r="82" stroke-width="3" stroke-dasharray="66 20" transform="rotate(8)"/>
+<circle r="60" fill="#0b1627" stroke="#479cb3"/>
+<path d="M-40 0h6l6 -12 8 30 10 -46 10 58 10 -48 9 29 8 -18 6 7h7" stroke-linejoin="round" stroke-width="5" stroke-linecap="round"/>
+</g></svg>
